@@ -51,7 +51,7 @@
     "fumadocs-ui": "15.0.15",
     "input-otp": "^1.4.1",
     "jotai": "^2.12.1",
-    "jsrsasign": "^11.1.0",
+    "jsrsasign": "^11.1.1",
     "lucide-react": "^0.477.0",
     "motion": "^12.4.10",
     "next": "15.2.3",
